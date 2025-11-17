@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Passive Income Builder – Learn to Earn While You Sleep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Learn practical, realistic ways to build passive income streams through digital products, content, and simple online systems. No get-rich-quick promises." />
+
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --bg-alt: #ffffff;
+      --primary: #2563eb;
+      --primary-soft: #dbeafe;
+      --accent: #16a34a;
+      --accent-soft: #dcfce7;
+      --text: #0f172a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --danger: #b91c1c;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 18px 40px rgba(15, 23, 42, 0.08);
+      --shadow-light: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0ecff 0, #f4f7fb 40%, #f4f7fb 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header / Nav */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(244, 247, 251, 0.96),
+        rgba(244, 247, 251, 0.9),
+        rgba(244, 247, 251, 0.86)
+      );
+      border-bottom: 1px solid rgba(209, 213, 219, 0.7);
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .logo-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 25% 20%, #93c5fd, #2563eb);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #f9fafb;
+      font-size: 0.8rem;
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.55);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.8rem;
+      align-items: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      transition: background 0.15s ease, color 0.15s ease, transform 0.08s ease;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      background: rgba(219, 234, 254, 0.9);
+      color: var(--primary);
+      transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #f9fafb !important;
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+    }
+    .nav-cta:hover {
+      background: #1d4ed8;
+    }
+
+    .nav-toggle {
+      display: none;
+      border: none;
+      background: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Layout */
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    /* Hero */
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+      gap: 2.4rem;
+      align-items: center;
+      margin-top: 1.3rem;
+      padding: 2.2rem 1.8rem;
+      border-radius: 26px;
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.97),
+        rgba(219, 234, 254, 0.99)
+      );
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.55rem;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.7rem;
+      font-size: clamp(2rem, 2.8vw + 1rem, 2.8rem);
+      letter-spacing: -0.03em;
+      color: #0f172a;
+    }
+
+    .hero-highlight {
+      color: var(--accent);
+    }
+
+    .hero p {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .hero-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.1rem 0 1.3rem;
+    }
+
+    .hero-pill {
+      font-size: 0.8rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      background: rgba(248, 250, 252, 0.98);
+      color: #111827;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+      margin-top: 0.7rem;
+    }
+
+    .btn-primary {
+      border-radius: 999px;
+      border: none;
+      padding: 0.8rem 1.6rem;
+      font-size: 0.95rem;
+      cursor: pointer;
+      background: linear-gradient(135deg, var(--primary), #1d4ed8);
+      color: #f9fafb;
+      font-weight: 600;
+      box-shadow: 0 15px 32px rgba(37, 99, 235, 0.4);
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(37, 99, 235, 0.45);
+      filter: brightness(1.03);
+    }
+
+    .btn-ghost {
+      border-radius: 999px;
+      padding: 0.78rem 1.35rem;
+      border: 1px solid rgba(148, 163, 184, 0.85);
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--muted);
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(241, 245, 249, 0.96);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-light);
+    }
+
+    .hero-aside {
+      background: rgba(15, 23, 42, 0.03);
+      border-radius: 22px;
+      padding: 1.4rem 1.3rem 1.6rem;
+      border: 1px solid rgba(209, 213, 219, 0.95);
+    }
+
+    .hero-aside h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1rem;
+      color: #111827;
+    }
+
+    .hero-aside p {
+      margin: 0.1rem 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.9rem;
+    }
+
+    .metric {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 0.6rem 0.7rem;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .metric span {
+      display: block;
+    }
+
+    .metric-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .metric-value {
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.15rem;
+    }
+
+    .hero-note {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin-top: 0.75rem;
+      border-top: 1px dashed rgba(209, 213, 219, 0.9);
+      padding-top: 0.55rem;
+    }
+
+    /* Section headers */
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.1rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+
+    .section-header p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      max-width: 420px;
+    }
+
+    /* Grid cards */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background: var(--bg-alt);
+      border-radius: var(--radius-lg);
+      padding: 1.2rem 1.2rem 1.3rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.6rem;
+      font-size: 1.05rem;
+      color: #111827;
+    }
+
+    .card p {
+      margin: 0.25rem 0;
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+
+    .pill-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: #1d4ed8;
+      margin-bottom: 0.4rem;
+      font-weight: 500;
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #3b82f6;
+    }
+
+    .list-unstyled {
+      list-style: none;
+      padding: 0;
+      margin: 0.25rem 0;
+    }
+
+    .list-unstyled li {
+      margin-bottom: 0.18rem;
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+
+    /* Email / Lead form */
+
+    .cta-section {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 1.8rem 1.6rem 1.7rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-light);
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.3fr);
+      gap: 1.7rem;
+      align-items: center;
+      margin-top: 2.4rem;
+    }
+
+    .cta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #166534;
+      margin-bottom: 0.6rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .cta-badge span {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .cta-form h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.25rem;
+    }
+
+    .cta-form p {
+      margin: 0 0 0.9rem;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .form-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      align-items: center;
+    }
+
+    .form-row input[type="email"] {
+      flex: 1 1 180px;
+      min-width: 0;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .form-row input[type="email"]:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.25);
+    }
+
+    .form-note {
+      margin-top: 0.6rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .cta-checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .cta-checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .cta-check {
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-top: 0.1rem;
+    }
+
+    /* Disclaimer */
+
+    .disclaimer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-md);
+      border: 1px dashed var(--border);
+      background: rgba(249, 250, 251, 0.96);
+    }
+
+    .warning {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid rgba(209, 213, 219, 0.85);
+      padding: 1.5rem 1.25rem 2rem;
+      background: linear-gradient(
+        to top,
+        rgba(241, 245, 249, 0.9),
+        rgba(248, 250, 252, 0.95)
+      );
+      margin-top: 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 880px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1.7rem 1.3rem 1.8rem;
+      }
+      .hero-aside {
+        order: -1;
+      }
+      .cta-section {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 56px;
+        right: 0;
+        background: rgba(244, 247, 251, 0.97);
+        box-shadow: 0 14px 40px rgba(15, 23, 42, 0.25);
+        padding: 0.7rem 0.9rem;
+        border-radius: 0 0 16px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-right: 1rem;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding-inline: 1rem;
+      }
+      .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">
+        <div class="logo-mark">PI</div>
+        <span>Passive Income Builder</span>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#what">What It Is</a>
+        <a href="#streams">Income Streams</a>
+        <a href="#steps">Action Steps</a>
+        <a href="#resources">Resources</a>
+        <a href="#newsletter" class="nav-cta">Free Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="hero-eyebrow">Practical wealth building</div>
+        <h1>
+          Build <span class="hero-highlight">realistic passive income</span>
+          with simple online systems.
+        </h1>
+        <p>
+          No hype. No “overnight” promises. Just clear ideas, frameworks, and
+          step-by-step actions to help you create digital assets that can earn
+          for you 24/7.
+        </p>
+
+        <div class="hero-pill-row">
+          <div class="hero-pill">✅ Digital products</div>
+          <div class="hero-pill">✅ Content & audience</div>
+          <div class="hero-pill">✅ Affiliate income</div>
+          <div class="hero-pill">✅ Systems & automation</div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="scrollToSection('steps')">
+            See the 4-step game plan
+          </button>
+          <button class="btn-ghost" onclick="scrollToSection('newsletter')">
+            Get the free starter checklist →
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero-aside">
+        <h2>Your future income engine</h2>
+        <p>
+          The goal is simple: build assets once, and let them keep working for you
+          with minimal ongoing effort.
+        </p>
+        <div class="hero-metrics">
+          <div class="metric">
+            <span class="metric-label">Goal</span>
+            <span class="metric-value">$500–$2,000 / month</span>
+            <span>in extra income over time.</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Focus</span>
+            <span class="metric-value">1–2 streams</span>
+            <span>you can actually maintain.</span>
+          </div>
+        </div>
+        <p class="hero-note">
+          This site is for education only. It does <strong>not</strong> give personalized
+          financial advice and does not guarantee any level of results or income.
+        </p>
+      </aside>
+    </section>
+
+    <!-- What is passive income -->
+    <section id="what">
+      <div class="section-header">
+        <h2>What Is Passive Income Really?</h2>
+        <p>
+          Passive income is not “do nothing and get rich”. It’s doing focused work up front
+          to create assets that can keep earning with less effort later.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> The simple idea
+          </div>
+          <h3>Earn from assets, not just hours</h3>
+          <p>
+            Traditional income trades time for money: you work a set number of hours
+            and get paid once. Passive income comes from assets you create once and
+            can sell or monetize many times.
+          </p>
+          <p>
+            Examples include digital products, memberships, online courses, templates,
+            or content that earns from ads or affiliate links.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> What it takes
+          </div>
+          <h3>Front-loaded effort, long-term benefit</h3>
+          <ul class="list-unstyled">
+            <li>• Time to learn and build your first asset</li>
+            <li>• Basic skills (writing, video, design, or problem-solving)</li>
+            <li>• Consistency to refine and improve over months</li>
+            <li>• Patience – results usually come slowly, then faster</li>
+          </ul>
+          <p>
+            Think “build a small machine”, not “find a magic shortcut”.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Expectations
+          </div>
+          <h3>What passive income is <em>not</em></h3>
+          <p>
+            It is <strong>not</strong> guaranteed, instant, or risk-free. You may try
+            ideas that don’t work and need to adjust.
+          </p>
+          <p>
+            Treat it like a small experiment: control what you can (skills, effort,
+            learning) and accept that results are never promised.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Income streams -->
+    <section id="streams">
+      <div class="section-header">
+        <h2>Popular Passive Income Streams</h2>
+        <p>
+          Start with the options that fit your skills, interests, and available time.
+          You don’t need all of them — one solid stream is enough to begin.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Digital products
+          </div>
+          <h3>Ebooks, templates & printables</h3>
+          <p>
+            Create something once and sell it over and over again on marketplaces
+            or your own site.
+          </p>
+          <ul class="list-unstyled">
+            <li>• Notion or Excel templates</li>
+            <li>• Checklists, planners, or trackers</li>
+            <li>• Short guides or ebooks</li>
+            <li>• Simple digital downloads (scripts, prompts, etc.)</li>
+          </ul>
+          <p>
+            Great for creators who like writing, design, or organizing information.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Content & audience
+          </div>
+          <h3>YouTube, blogs & newsletters</h3>
+          <p>
+            Publish helpful content around a topic, grow an audience, and monetize
+            with ads, sponsors, or product recommendations.
+          </p>
+          <ul class="list-unstyled">
+            <li>• Helpful how-to videos</li>
+            <li>• Niche blogs or review sites</li>
+            <li>• Email newsletters and mini-courses</li>
+          </ul>
+          <p>
+            This takes time to grow, but can become a powerful long-term asset.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Affiliate marketing
+          </div>
+          <h3>Recommend tools you already use</h3>
+          <p>
+            Share honest recommendations for products and services, and earn a
+            commission when people buy through your link.
+          </p>
+          <ul class="list-unstyled">
+            <li>• Add affiliate links to blog posts or videos</li>
+            <li>• Share curated tool lists or “stacks”</li>
+            <li>• Focus on products that genuinely help your audience</li>
+          </ul>
+          <p>
+            Trust matters: be transparent that links may be affiliate links.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Other ideas
+          </div>
+          <h3>Courses, memberships & more</h3>
+          <p>
+            Once you’ve helped people with a problem, you can package your knowledge:
+          </p>
+          <ul class="list-unstyled">
+            <li>• Short online courses or workshops</li>
+            <li>• Paid communities or memberships</li>
+            <li>• Toolkits that combine multiple resources</li>
+          </ul>
+          <p>
+            Start simple: a mini-course or small product often beats a huge,
+            overwhelming project.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section id="steps">
+      <div class="section-header">
+        <h2>The 4-Step Game Plan</h2>
+        <p>
+          Use this as a high-level roadmap. You can repeat this loop for every new
+          income stream you test.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Step 1
+          </div>
+          <h3>Pick a problem & audience</h3>
+          <p>
+            Money follows problems being solved. Choose:
+          </p>
+          <ul class="list-unstyled">
+            <li>• A specific type of person (students, freelancers, busy parents, etc.)</li>
+            <li>• A specific problem they struggle with</li>
+          </ul>
+          <p>
+            Your job: help them solve that problem faster, easier, or cheaper.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Step 2
+          </div>
+          <h3>Create a small “minimum viable” asset</h3>
+          <p>
+            Don’t start with a huge course or massive site. Instead:
+          </p>
+          <ul class="list-unstyled">
+            <li>• A simple template</li>
+            <li>• A short PDF guide</li>
+            <li>• A focused 3-video mini-course</li>
+          </ul>
+          <p>
+            Ship something small, learn from it, then improve or expand.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Step 3
+          </div>
+          <h3>Distribute & get eyeballs</h3>
+          <p>
+            Even a great product can’t sell if nobody sees it. Choose 1–2 channels:
+          </p>
+          <ul class="list-unstyled">
+            <li>• One social platform (YouTube, TikTok, Instagram, etc.)</li>
+            <li>• A basic blog or landing page (like this one!)</li>
+            <li>• Your email list, if you have one</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Step 4
+          </div>
+          <h3>Optimize & systemize</h3>
+          <p>
+            Once you see even small results, ask:
+          </p>
+          <ul class="list-unstyled">
+            <li>• What content or offer is working best?</li>
+            <li>• Can I automate delivery and follow-up?</li>
+            <li>• What small tweak might increase conversions?</li>
+          </ul>
+          <p>
+            Over time, this is how you move toward more passive, less hands-on income.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Resources / tips -->
+    <section id="resources">
+      <div class="section-header">
+        <h2>Smart Habits for Long-Term Success</h2>
+        <p>
+          Building passive income is a marathon, not a sprint. These habits help you
+          stay consistent when motivation dips.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Time
+          </div>
+          <h3>Block “creator hours” each week</h3>
+          <p>
+            Schedule 2–5 hours per week for building your asset: planning, creating,
+            publishing, and improving. Treat it like an appointment with your future self.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Learning
+          </div>
+          <h3>Learn just-in-time</h3>
+          <p>
+            Instead of consuming endless tutorials, ask “What is my very next step?”
+            Then learn only what you need to complete that step.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-label">
+            <span class="pill-dot"></span> Mindset
+          </div>
+          <h3>Treat it like a series of experiments</h3>
+          <p>
+            Not every idea will work — and that’s okay. Aim to learn something from each
+            attempt so your next move is smarter.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Newsletter / lead capture -->
+    <section id="newsletter" class="cta-section">
+      <div class="cta-form">
+        <div class="cta-badge"><span></span> Free starter resource</div>
+        <h3>Get the “First $100 of Passive Income” checklist</h3>
+        <p>
+          A short, no-fluff PDF that walks you through choosing a niche, creating your
+          first simple offer, and publishing it in 7 days or less.
+        </p>
+        <form onsubmit="event.preventDefault(); alert('This is a demo form. Connect it to your email tool to collect subscribers.');">
+          <div class="form-row">
+            <input type="email" name="email" placeholder="Enter your best email" required />
+            <button type="submit" class="btn-primary">
+              Send me the checklist
+            </button>
+          </div>
+          <div class="form-note">
+            No spam. Ever. Just occasional, practical emails about building small, sustainable income streams.
+          </div>
+        </form>
+      </div>
+
+      <div>
+        <ul class="cta-checklist">
+          <li>
+            <span class="cta-check">✔</span>
+            <span>Ideas for tiny digital products you can launch quickly.</span>
+          </li>
+          <li>
+            <span class="cta-check">✔</span>
+            <span>Simple pricing and launch tips for beginners.</span>
+          </li>
+          <li>
+            <span class="cta-check">✔</span>
+            <span>Designed to work alongside a job or studies.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="disclaimer">
+      <p class="warning">Important disclaimer:</p>
+      <p>
+        The information on this site is for <strong>educational and general informational purposes only</strong>.
+        It does not constitute financial, investment, tax, or legal advice, and it does not make any promises
+        or guarantees regarding earnings or results.
+      </p>
+      <p>
+        Always do your own research and consider speaking with a qualified professional before making
+        financial decisions or investments.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> Passive Income Builder. All rights reserved.</div>
+      <div class="footer-links">
+        <span>Educational content only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    function toggleNav() {
+      var nav = document.getElementById('navLinks');
+      nav.classList.toggle('show');
+    }
+
+    // Smooth scroll helper
+    function scrollToSection(id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // Close mobile nav when clicking a link
+    document.addEventListener('click', function (e) {
+      if (e.target.matches('.nav-links a')) {
+        var nav = document.getElementById('navLinks');
+        nav.classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>
